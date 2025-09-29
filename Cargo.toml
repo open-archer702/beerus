@@ -27,7 +27,7 @@ regex = "1.11.1"
 once_cell = "1.16.0-pre.1"
 
 starknet-types-core = "0.1.7"
-starknet-crypto = "0.7.1"
+starknet-crypto = "0.8.1"
 
 base64 = "0.22.0"
 flate2 = "1.0.28"
